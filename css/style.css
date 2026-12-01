@@ -1,0 +1,241 @@
+/* Увімкнення плавної прокрутки для якірних посилань */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Базові скидання та загальні стилі */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace; /* Імітація стилю ескізу на папері */
+    background-color: #fcfcfc;
+    color: #333333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Шапка сайту на Flexbox */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px dashed #999;
+    padding-bottom: 15px;
+    margin-bottom: 40px; /* Збільшено відступ під шапкою */
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.main-nav {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    padding-bottom: 3px;
+}
+
+.nav-link.active, .nav-link:hover {
+    border-bottom: 2px solid #333;
+    font-weight: bold;
+}
+
+/* Головний екран (Hero Section) на Flexbox */
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 120px; /* Значно збільшено відступ знизу, щоб відсунути послуги */
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-note {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #888;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.hero-title {
+    font-size: 42px;
+    font-style: italic;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 25px;
+    max-width: 500px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+/* Стилізація кнопок відповідно до ескізу */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #ebdcb9; /* Колір виділеної кнопки з ескізу */
+    color: #333;
+    border: 1px solid #cbb88a;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    background-color: #dfcd9f;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #333;
+    border: 1px dashed #333;
+}
+
+.btn-secondary:hover {
+    background-color: #f0f0f0;
+}
+
+.btn-hint {
+    font-size: 14px;
+    color: #a66;
+    margin-top: 10px;
+}
+
+/* Оновлена секція послуг з додатковим простором */
+.services-section {
+    text-align: center;
+    margin-bottom: 100px;
+    padding-top: 40px; /* Додатковий внутрішній відступ зверху для м'якого скролу */
+    border-top: 1px dashed #eee; /* Легка роздільна лінія між екранами */
+}
+
+.section-title {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 45px;
+}
+
+/* Сітка карток на Flexbox */
+.services-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px; /* Трохи збільшено проміжок між картками */
+}
+
+.service-card {
+    flex: 1;
+    padding: 25px;
+    background-color: #ffffff;
+    min-height: 220px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02); /* Легка тонка тінь для об'єму */
+}
+
+.card-solid {
+    border: 1px solid #333;
+}
+
+.card-dashed {
+    border: 1px dashed #333;
+}
+
+.card-num {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.card-title {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card-desc {
+    font-size: 14px;
+    color: #666;
+}
+
+/* Підвал */
+.site-footer {
+    border-top: 1px dashed #999;
+    padding: 25px 0;
+    text-align: left;
+    font-size: 14px;
+    color: #666;
+}
+
+/* Стилі для сторінки про нас */
+.about-main {
+    display: flex;
+    justify-content: center;
+    padding: 40px 0;
+}
+
+.about-container {
+    max-width: 700px;
+    border: 1px solid #333;
+    padding: 30px;
+    background-color: #fff;
+}
+
+.about-title {
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.about-text {
+    margin-bottom: 15px;
+    font-family: sans-serif;
+    font-size: 15px;
+}
+
+.about-back {
+    margin-top: 30px;
+}
+
+/* Адаптивність для мобільних пристроїв */
+@media (max-width: 768px) {
+    .hero-section, .services-grid {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .site-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .hero-section {
+        margin-bottom: 60px;
+    }
+}

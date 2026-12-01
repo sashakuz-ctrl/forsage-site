@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Автошкола Форсаж — Головна</title>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+    <!-- Шапка сайту -->
+    <header class="site-header">
+        <div class="logo">【 FORSAGE 】</div>
+        <nav class="main-nav">
+            <a href="index.html" class="nav-link active">Головна</a>
+            <a href="about.html" class="nav-link">Про нас</a>
+            <a href="#services" class="nav-link">Послуги</a>
+            <a href="#contacts" class="nav-link">Контакти</a>
+        </nav>
+    </header>
+
+    <!-- Головний екран (Hero Section) з реальним фото автомобіля -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <span class="hero-note">Твій впевнений старт</span>
+            <h1 class="hero-title">Ідея, що варта уваги!</h1>
+            <p class="hero-description">
+                Бажаєте впевнено керувати автомобілем та забути про страх на дорогах? 
+                Автошкола «Форсаж» пропонує сучасний підхід до навчання водіїв категорії B з акцентом на безпеку.
+            </p>
+            <div class="hero-actions">
+                <a href="#services" class="btn btn-primary">Наші послуги ↗</a>
+                <a href="about.html" class="btn btn-secondary">Дізнатись більше</a>
+            </div>
+            <p class="btn-hint">← кнопка має виділятися</p>
+        </div>
+        
+        <!-- Реальне фото для головного екрана -->
+        <div class="hero-image-container" style="flex: 1; max-width: 500px; width: 100%;">
+            <img src="images/keys.jpg" alt="Сучасний навчальний автомобіль" style="width: 100%; height: auto; border: 1px solid #333; border-radius: 4px; display: block;">
+        </div>
+    </section>
+
+    <!-- Секція напрямків / послуг із вбудованими зображеннями та поверненням -->
+    <section class="services-section" id="services">
+        <h2 class="section-title">Що ми пропонуємо?</h2>
+        <p class="section-subtitle">Три короткі переваги або напрямки нашого навчання</p>
+        
+        <div class="services-grid">
+            <!-- Картка 1: Послуга автопарку -->
+            <div class="service-card card-solid" style="display: flex; flex-direction: column; justify-content: space-between; text-align: left;">
+                <div>
+                    <h3 class="card-num">01. Послуга</h3>
+                    <h4 class="card-title">Сучасний автопарк</h4>
+                    <p class="card-desc" style="margin-bottom: 15px;">Практика на нових та технічно справних автомобілях. Ви можете обрати механічну (МКПП) або автоматичну (АКПП) коробку передач.</p>
+                </div>
+                <img src="images/car.jpg" alt="Наш автопарк" style="width: 100%; height: 130px; object-fit: cover; border: 1px solid #333; border-radius: 4px;">
+            </div>
+
+            <!-- Картка 2: Послуга теорії -->
+            <div class="service-card card-dashed" style="display: flex; flex-direction: column; justify-content: space-between; text-align: left;">
+                <div>
+                    <h3 class="card-num">02. Якість</h3>
+                    <h4 class="card-title">Теорія Онлайн та Офлайн</h4>
+                    <p class="card-desc" style="margin-bottom: 15px;">Зручні інтерактивні класи у вечірніх або ранкових групах поруч із домом, а також можливість повного дистанційного навчання.</p>
+                </div>
+                <img src="images/write.jpg" alt="Навчальний клас теорії" style="width: 100%; height: 130px; object-fit: cover; border: 1px solid #333; border-radius: 4px;">
+            </div>
+
+            <!-- Картка 3: Супровід -->
+            <div class="service-card card-solid" style="display: flex; flex-direction: column; justify-content: space-between; text-align: left;">
+                <div>
+                    <h3 class="card-num">03. Підтримка</h3>
+                    <h4 class="card-title">Іспити під ключ</h4>
+                    <p class="card-desc" style="margin-bottom: 15px;">Ми повністю готуємо пакет документів та надаємо повний супровід і підтримку нашого інструктора під час складання іспитів у Сервісному центрі МВС.</p>
+                </div>
+                <div style="background-color: #ebdcb9; border: 1px dashed #cbb88a; padding: 15px; border-radius: 4px; text-align: center; font-weight: bold; font-size: 14px;">
+                    Посвідчення без стресу!
+                </div>
+            </div>
+        </div>
+
+        <!-- Кнопка повернення вгору головної сторінки -->
+        <div style="margin-top: 30px; text-align: center;">
+            <a href="#" class="btn btn-secondary" style="font-size: 14px; padding: 8px 16px;">▲ Повернутися на початок головної</a>
+        </div>
+    </section>
+
+    <!-- Підвал (Футер) -->
+    <footer class="site-footer" id="contacts">
+        <p>Підвал: контакти · соціальні мережі · © 2026</p>
+    </footer>
+
+</body>
+</html>
